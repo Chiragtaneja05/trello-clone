@@ -1,0 +1,207 @@
+.column {
+  width: 272px;
+  min-width: 272px;
+  background-color: #f1f2f4; /* Trello's list grey */
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  max-height: 100%;
+  flex-shrink: 0;
+  box-shadow: 0 1px 1px rgba(0, 0, 0, 0.1);
+  transition: background-color 0.2s ease;
+}
+
+.overlay {
+  transform: rotate(3deg);
+  box-shadow: 0 12px 24px -6px rgba(9, 30, 66, 0.3);
+  cursor: grabbing;
+}
+
+.header {
+  padding: 12px 12px 8px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  cursor: grab;
+}
+
+.header:active {
+  cursor: grabbing;
+}
+
+.title {
+  flex: 1;
+  font-size: 14px;
+  font-weight: 600;
+  color: #172b4d;
+  padding: 4px 8px;
+  margin: 0;
+  cursor: pointer;
+}
+
+.titleInput {
+  flex: 1;
+  border: 2px solid #0067b1;
+  border-radius: 4px;
+  padding: 4px 8px;
+  font-size: 14px;
+  font-weight: 600;
+  background: white;
+  color: #172b4d;
+  outline: none;
+}
+
+.headerActions {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.count {
+  font-size: 11px;
+  color: #44546f;
+  background: rgba(0, 0, 0, 0.06);
+  padding: 2px 6px;
+  border-radius: 10px;
+}
+
+.menuBtn {
+  border: none;
+  background: transparent;
+  color: #44546f;
+  padding: 4px 8px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.menuBtn:hover {
+  background: rgba(0, 0, 0, 0.08);
+}
+
+.cardsContainer {
+  flex: 1;
+  overflow-y: auto;
+  padding: 0 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-height: 10px;
+}
+
+/* Custom scrollbar for lists */
+.cardsContainer::-webkit-scrollbar {
+  width: 8px;
+}
+.cardsContainer::-webkit-scrollbar-thumb {
+  background: #dcdfe4;
+  border-radius: 10px;
+}
+
+.footer {
+  padding: 8px;
+}
+
+.addCardTrigger {
+  width: 100%;
+  padding: 8px 12px;
+  background: transparent;
+  border: none;
+  border-radius: 8px;
+  color: #44546f;
+  font-size: 14px;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  text-align: left;
+}
+
+.addCardTrigger:hover {
+  background: rgba(0, 0, 0, 0.08);
+  color: #172b4d;
+}
+
+.plusIcon {
+  font-size: 18px;
+}
+
+.addCardForm {
+  background: #f1f2f4;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.cardInput {
+  width: 100%;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 8px;
+  background: white;
+  box-shadow: 0 1px 1px rgba(0, 0, 0, 0.2);
+  font-size: 14px;
+  min-height: 60px;
+  resize: none;
+  outline: none;
+  font-family: inherit;
+}
+
+.addCardActions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.addCardBtn {
+  background: #0067b1;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.cancelBtn {
+  background: transparent;
+  border: none;
+  font-size: 18px;
+  color: #44546f;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.menu {
+  position: absolute;
+  top: 30px;
+  right: 0;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 8px 16px -4px rgba(9, 30, 66, 0.25);
+  z-index: 100;
+  width: 160px;
+  padding: 4px;
+}
+
+.menu button {
+  width: 100%;
+  padding: 8px 12px;
+  text-align: left;
+  background: transparent;
+  border: none;
+  font-size: 14px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.menu button:hover {
+  background: #f1f2f4;
+}
+
+.danger {
+  color: #ae2e24 !important;
+}

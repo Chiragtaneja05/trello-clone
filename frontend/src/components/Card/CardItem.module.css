@@ -1,0 +1,104 @@
+.card {
+  background: white;
+  border-radius: var(--radius-sm);
+  box-shadow: var(--shadow-sm);
+  cursor: pointer;
+  transition:
+    box-shadow 0.15s,
+    transform 0.1s;
+  overflow: hidden;
+  user-select: none;
+}
+.card:hover {
+  box-shadow: var(--shadow-md);
+  transform: translateY(-1px);
+}
+
+.overlay {
+  box-shadow: var(--shadow-lg);
+  transform: rotate(2deg) scale(1.02);
+  cursor: grabbing;
+}
+
+.cover {
+  height: 32px;
+  width: 100%;
+}
+
+.labels {
+  display: flex;
+  gap: 4px;
+  flex-wrap: wrap;
+  padding: 6px 10px 0;
+}
+.label {
+  height: 8px;
+  min-width: 40px;
+  border-radius: 100px;
+  opacity: 0.85;
+}
+
+.title {
+  padding: 8px 10px 6px;
+  font-size: 13.5px;
+  font-weight: 500;
+  color: var(--text-primary);
+  line-height: 1.4;
+  word-break: break-word;
+}
+
+.footer {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 0 10px 8px;
+  flex-wrap: wrap;
+}
+
+.badge {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--text-secondary);
+  background: rgba(0, 0, 0, 0.06);
+  padding: 2px 7px;
+  border-radius: 100px;
+}
+.badge.overdue {
+  background: #ffedeb;
+  color: var(--red);
+}
+.badge.dueToday {
+  background: #fff4e5;
+  color: #d97706;
+}
+
+.iconBadge {
+  color: var(--text-muted);
+  display: flex;
+  align-items: center;
+}
+
+.members {
+  display: flex;
+  gap: 2px;
+  margin-left: auto;
+}
+.memberAvatar {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  color: white;
+  font-size: 9px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid white;
+  margin-left: -4px;
+}
+.memberAvatar:first-child {
+  margin-left: 0;
+}
